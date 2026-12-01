@@ -1,0 +1,2 @@
+# PAST-CI-PMBM-Provenance-Aware-Spatiotemporal-Confidence-and-Correlation-Safe-Fusion
+PAST-CI-PMBM, a provenance-aware spatiotemporal confidence framework for correlation-safe asynchronous Poisson multi-Bernoulli mixture (PMBM) fusion. Each sensing node maintains a local PMBM posterior and communicates a compact Poisson multi-Bernoulli (PMB) representation enriched with temporal, reliability, and provenance information.
